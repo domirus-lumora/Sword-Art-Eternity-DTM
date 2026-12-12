@@ -31,7 +31,7 @@ Katana damage 23, katana proficiency bonus +0. Damage to Floor 1 lvl 20 Little N
 | Weapon type | Attack type | Damage breakdown | Multiplication | Number of attack | Note |
 | --- | --- | --- | --- | --- | --- |
 | Katana | m1 | 90 | 1 | 1 | $` 23+67+0 = 90 `$ |
-| Katana | m2 | 171 | 1.9 ( $` = \frac{171}{(23+67+0)} $` ) | 1 | $` 90 \times 1.9 = 171 `$ |
+| Katana | m2 | 171 | 1.9 ( $` = \frac{171}{(23+67+0)}  `$ ) | 1 | $` 90 \times 1.9 = 171 `$ |
 | Katana | Counter-attack | 158 | 1.75 | 1 | $` (23+67+0)\times 1.75 = 157.5 `$ |
 | Katana (proficiency bonus +1) | m1 cycle | 91*3 + 123 | 4.35 | 4 | $` (23+67+1)\times3 + (23+67+1).35 = 395.85 `$ |
 | Katana (proficiency bonus +1) | Sword Skill (Vorpal Strike β) | 636 | 6.993 ($` = 5.18 \times 1.35 `$ ) | 1 | $` [(23+67+1) \times 5.18] \times 1.35 `$ = 636.363 |
