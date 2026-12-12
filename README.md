@@ -2,22 +2,20 @@
 
 ## **Sword Art Eternity — Data & Theory Mechanics**
 
-[English Version](ENG_README.md)
+[Chinese version](./CN_README.md)
 
-这里是 Roblox 游戏 **Sword Art Eternity** 的社区数据资料库，计划收录经验数据、伤害数据，以及一系列尚未公开、却对游玩体验有重大影响的游戏机制数据。
+This is a community-driven data repository for the Roblox game [**Sword Art Eternity**](https://www.roblox.com/games/13725495850/Sword-Art-Eternity). It aims to document EXP data, damage data, and various undisclosed game mechanics that have a significant impact on the gameplay experience.
 
-不是每个人都喜欢一边打游戏一边计算伤害，也不是所有人都会认真考虑 Boss 需要承受多少次普攻才能被击败。这是事实，我们无法改变。
+Not everyone enjoys calculating damage while playing. Not everyone wants to figure out how many normal attacks it takes to defeat a boss. That's simply a fact, and we cannot change that.
 
-但倘若有一个人，哪怕只有一个人，需要计算伤害、经验，不论是为了解惑，还是为了评估投入，我们都会挺身而出。
+But if there is even one person who needs to calculate damage or EXP, whether out of curiosity or to evaluate their investments, we will be there to help.
 
 **Inspired by KQM.**
 
 ---
 
-## 如何开始？
+## How to start contribute?
 
-阅读[CONTRIBUTING.md](docs/CN/CONTRIBUTING.md)了解贡献者规范即可开始，SAEDTM期待你的加入。
+Read [CONTRIBUTING.md](docs/ENG/CONTRIBUTING.md) to know standard of contribute, and you can start contribute.
 
----
-
-> *Probatio, non opinio*.
+> *Mensura, non coniectura*.

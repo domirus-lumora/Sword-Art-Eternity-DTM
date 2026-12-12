@@ -16,6 +16,12 @@ Contributing to DTM is not particularly difficult. You don't need a PhD in mathe
 2. Understand that data is not necessarily consistent or universal. It can become outdated and may need to be revised as new findings emerge.
 3. Learning basic Markdown syntax is recommended to make contributing easier.
 
+## Note
+
+1. If [Data of attack](../../data/Attack/data.md) involved Sword Skill:
+
+    - If tester/contributor has unlocked Mastery III or above, please use the multiplication given in Mastery III to prevent skill charge problem.
+
 ## Important Documents
 
 Before contributing, make sure that the data you provide is reproducible (or at least reproducible under current conditions) or supported by repeatable experiments.
