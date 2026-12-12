@@ -2,7 +2,7 @@
 
 ## **Sword Art Eternity — Data & Theory Mechanics**
 
-[English Version](ENG_README.md)
+[English Version](README.md)
 
 这里是 Roblox 游戏 [**Sword Art Eternity**](https://www.roblox.com/games/13725495850/Sword-Art-Eternity) 的社区数据资料库，计划收录经验数据、伤害数据，以及一系列尚未公开、却对游玩体验有重大影响的游戏机制数据。
 

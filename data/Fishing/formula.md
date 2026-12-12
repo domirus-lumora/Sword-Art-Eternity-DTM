@@ -12,13 +12,13 @@ Here will list all of the formula that we estimated or guessed.
 ## Fishing rod type
 
 - Iron Fishing rod
-- Crytsalite Fishing Rod
+- Crystalite Fishing Rod
 - Verdite Fishing rod
 
 ## Formula
 
 - River trout : 100 EXP
-- Silver minnow : 60 EXP
+- Silver minnow : 70 EXP
 - Lake bass: 160 EXP
 - Shrimp : 150 EXP
 

@@ -42,7 +42,7 @@ Spear A damage 28, Spear B damage 11, spear proficency bonus +1.
 | Weapon type | Attack type | Damage breakdown | Multiplication | Number of attack | Note |
 | --- | --- | --- | --- | --- | --- |
 | Spear A | m1 | 96 | 1 | 1 | (28+67+1) |
-| Spear A | Counter-attack | 168 | 1.75 | 1 | $` (28+67+1) \times 1.75 = 308 `$ |
+| Spear A | Counter-attack | 168 | 1.75 | 1 | $` (28+67+1) \times 1.75 = 168 `$ |
 | Spear A | m2 | 182 | 1.9 | 1 | $` (28+67+1) \times 1.9 = 182.4 `$ |
 | Spear B | m1 | 79 | 1 | 1 | 11+67+1 |
 | Spear A | Counter-attack | 138 | 1.75 | 1 | $` (11+67+1) \times 1.75 = 138.25 `$ |

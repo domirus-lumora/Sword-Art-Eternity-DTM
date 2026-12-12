@@ -32,7 +32,7 @@ For the Weapon Damage modifier, it belongs to certain weapon. Most tested weapon
 
 | Weapon types | Attack type | Attack damage breakdown | Note |
 | --- | --- | --- | --- |
-| All weapons | m1 cycle | Base damage \* 4 + Base damage \* 1.35 | None |
+| All weapons | m1 cycle | Base damage \* count of m1 cycle  + Base damage \* 1.35 | None |
 | All weapons | m2 | Base damage \* 1.9 | None |
 | All weapons | Counter-attack | Base damage \* 1.75 | None |
 | All weapons | Counter-m2 | Base damage \* 1.75 * 1.9 | 1.75 \*1.9 = 3.325 |
