@@ -4,7 +4,7 @@
 
 1. Some abbreviations are used in the discussion (see List 1.1).
 2. We do not know whether the SAE developer uses `float` / `double` (decimal) or `int` (integer) data types to represent damage values. To avoid making assumptions, this document does not consider decimal values.
-3. Please refer to the [appendices list](../../docs/appendices.md).
+3. Please refer to the [appendices list](../docs/appendices.md).
 4. The formulas presented here are estimates and do not necessarily reflect the developer's actual implementation.
 
 ## 2026-12-21T00:32:00+08:00 β
