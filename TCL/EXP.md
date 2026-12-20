@@ -1,4 +1,4 @@
-# TheoryCrafting Library for Vitality
+# TheoryCrafting Library for EXP
 
 ## Note
 
