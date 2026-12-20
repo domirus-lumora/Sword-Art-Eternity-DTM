@@ -16,6 +16,6 @@ But if there is even one person who needs to calculate damage or EXP, whether ou
 
 ## How to start contribute?
 
-Read [CONTRIBUTING.md](docs/ENG/CONTRIBUTING.md) to know standard of contribute, and you can start contribute.
+Read [CONTRIBUTING.md](docs/EN/CONTRIBUTING.md) to know standard of contribute, and you can start contribute.
 
 > *Mensura, non coniectura*.
