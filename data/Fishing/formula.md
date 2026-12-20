@@ -1,26 +1,39 @@
 # Fishing
 
-Here will list all of the formula that we estimated or guessed.
+This document lists all the formulas that we have estimated or hypothesized.
 
 ## Note
 
-1. There is some abbreviation in discussion. (List 1.1)
-2. We don't know whether SAE developer uses `float` / `double` (decimal) type or `int` (integer) as the data type of the damages. To prevent guessing, this document will not consider decimal.
-3. There is an [appendices list](../../docs/appendices.md), please take a look.
-4. These formulas are estimated, not in developer's actual code.
+1. Some abbreviations are used in the discussion (see List 1.1).
+2. We do not know whether the SAE developer uses `float` / `double` (decimal) or `int` (integer) data types to represent damage values. To avoid making assumptions, this document does not consider decimal values.
+3. Please refer to the [appendices list](../../docs/appendices.md).
+4. The formulas presented here are estimates and do not necessarily reflect the developer's actual implementation.
 
-## Fishing rod type
+## Fishing Rod Types
 
-- Iron Fishing rod
-- Crystalite Fishing Rod
-- Verdite Fishing rod
+- Iron Fishing Rod
+- Crystallite Fishing Rod
+- Fishing Rod
 
-## Formula
+## Formulas
 
-- River trout : 100 EXP
-- Silver minnow : 70 EXP
-- Lake bass: 160 EXP
-- Shrimp : 150 EXP
+### EXP Gained from Fish
 
-Fishing lvl 2 -> lvl 3 EXP required : 6596
-Fishing lvl 3 -> lvl 4 EXP required : 8364
+- River Trout: 100 EXP
+- Silver Minnow: 70 EXP
+- Lake Bass: 160 EXP
+- Shrimp: 150 EXP
+- Spotted Carp: 240 EXP
+
+### EXP Requirements
+
+- Fishing Level 2 → Level 3: 6,596 EXP
+- Fishing Level 3 → Level 4: 8,364 EXP
+
+Based on the [TheoryCrafting Library (TCL)](../../TCL/exp.md), Fishing may share the same EXP progression formula as Blacksmithing, as described below.
+
+The EXP required to advance from Level L to Level L + 1 is defined as:
+
+$`EXP(L) = 136L^2 + 1088L + 3876`$
+
+Where L is the current level - 1.

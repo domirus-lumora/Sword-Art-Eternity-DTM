@@ -1,5 +1,36 @@
 # Data for fishing
 
+## Note
+
+1. There is some abbreviation in discussion. (List 1.1)
+2. We don't know whether SAE developer uses `float` / `double` (decimal) type or `int` (integer) as the data type of the damages. To prevent guessing, this document will not consider decimal.
+3. There is an [appendices list](../../docs/appendices.md), please take a look.
+4. These formulas are estimated, not in developer's actual code.
+5. (?) means data might have problem or there is some thing that shouldn't happen.
+
+## 2026-12-18T18:08:00+08:00
+
+Status: lvl 3 fishing, crystalite fishing rod, iron fishing rod, fishing rod. Fishing at a river around Tolbana (Floor 1).
+
+| Fish type | EXP before fishing | EXP after fishing | EXP gained (After - Before) | Number of mistakes | Type of fishing rod | Note |
+| --- | --- | --- | --- | --- | --- | --- |
+| Lake bass | 0 | 160 | 160 | 0 | Crystalite | None |
+| Silver minnow | 160 | 230 | 70 | 0 | Crystalite | None |
+| Silver minnow | 230 | 300 | 70 | 0 | Crystalite | None |
+| Shrimp | 300 | 450 | 150 | 0 | Fishing rod | None |
+| Silver minnow | 450 | 520 | 70 | 0 | Fishing rod | None |
+| River trout | 520 | 620 | 100 | 0 | Fishing rod | None |
+| Spotted carp | 620 | 860 | 240 | 0 | Fishing rod | It need tiring twice and it is gold in color |
+| River trout | 860 | 960 | 100 | 0 | Fishing rod | None |
+| Lake bass | 0 | 960 | 1120 | 160 | Iron fishing rod | None |
+| Shrimp | 1120 | 1270 | 150 | 3 | Iron fishing rod | None |
+| Miss | 1270 | 1270 | 0 | 5 | Iron Fishing rod | It ran while I failed 5th time |
+| Miss | 1270 | 1270 | 0 | 5 | Crystalite Fishing rod | It ran while I failed 5th time |
+| Miss | 1270 | 1270 | 0 | 4 | Fishing rod | It ran while I failed 4th time |
+| Miss | 1270 | 1270 | 0 | 5 | Iron Fishing rod | It ran while I failed 5th time |
+| Miss | 1270 | 1270 | 0 | 5 | Crystalite Fishing rod | It ran while I failed 5th time |
+| Miss | 1270 | 1270 | 0 | 4 | Fishing rod | It ran while I failed 4th time |
+
 ## 2026-12-08T17:00:00+08:00
 
 Status: lvl 2 fishing, crystalite fishing rod. Fishing at a lake around the Town of Beginning (Floor 1).

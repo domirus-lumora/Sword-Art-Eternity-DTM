@@ -9,9 +9,13 @@
 5. Due to SAE didn't added defend for mobs at present, all of the data below is **tested 1 time only**.
 6. (?) means data might have problem or there is some thing that shouldn't happen.
 
+## 2026-12-13T19:04:00+09:00 β
+
+1098,814
+
 ## 2026-12-06T18:34:00+08:00 β
 
-Dagger damage 22, strength bonus 79, dagger proficiency bonus +8.4. Damage to Floor 1 lvl 20 Little Nepenthes.
+Status: Dagger damage 22,  bonus 79, dagger proficiency bonus +8.4. Damage to Floor 1 lvl 20 Little Nepenthes.
 
 | Weapon type | Attack type | Damage breakdown | Multiplication | Number of attack | Note |
 | --- | --- | --- | --- | --- | --- |
@@ -22,7 +26,7 @@ Dagger damage 22, strength bonus 79, dagger proficiency bonus +8.4. Damage to Fl
 
 ## 2026-11-22T10:46:00+08:00 β
 
-Status: Strength bonus +67.
+Status:  bonus +67.
 
 Sword Skill status: Vorpal Strike β Mastery V (5.18), Sonic Leap β Mastery V (3.68), Avalanche β Mastery I (4.48), Throwing Nails β Mastery I (1.5).
 
@@ -103,7 +107,7 @@ Mace damage 24, mace proficiency +0.
 
 ## 2026-11-16T21:33:00+08:00 β
 
-Status: Rapier, rapier damage 72, strength bonus +67, rapier proficiency bonus +41.5.
+Status: Rapier, rapier damage 72,  bonus +67, rapier proficiency bonus +41.5.
 
 | Weapon type | Attack type | Damage breakdown | Multiplication | Number of attack | Note |
 | --- | --- | --- | --- | --- | --- |
@@ -112,7 +116,7 @@ Status: Rapier, rapier damage 72, strength bonus +67, rapier proficiency bonus +
 
 ## 2026-10-26T10:28:00+08:00 α
 
-Status: Rapier, rapier damage 72, strength bonus +35, rapier proficiency bonus +22.
+Status: Rapier, rapier damage 72,  bonus +35, rapier proficiency bonus +22.
 
 | Weapon type | Attack type | Damage breakdown | Multiplication | Number of attack | Note |
 | --- | --- | --- | --- | --- | --- |
