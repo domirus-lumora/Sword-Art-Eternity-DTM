@@ -24,7 +24,15 @@ $$
 L = \text{Your level} - 1
 $$
 
-- This formula provides highly accurate predictions for higher levels, with an observed deviation of approximately ±2 EXP.
+- Based on the available data from Level 1 to Level 40, we can construct a quadratic formula to estimate the required EXP, and it is more acuurate compared to formula above:
+
+$`EXP(L) = 20.4053L^2 + 118.7008L + 207.75`$
+
+$$
+L = \text{Your level} - 1
+$$
+
+- This formula provides highly accurate predictions for higher levels, with an observed deviation of approximately ±1 EXP.
 
 ## Do `Fishing`, `Cooking`, and `Blacksmithing` Share the Same EXP Progression Formula?
 

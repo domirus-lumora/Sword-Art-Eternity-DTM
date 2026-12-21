@@ -13,7 +13,7 @@ This document lists all the formulas that we have estimated or hypothesized.
 
 Based on the [TheoryCrafting Library (TCL)](../../TCL/EXP.md), `Main Level`, `Strength`, `Agility`, `Stamina`, and `Weapon Proficiency` may share the same EXP progression formula. This formula was estimated using the *least squares method*, as shown below:
 
-$`EXP(L) = 20.4053L^2 + 118.7008L + 207.75`$
+$`EXP(L) = 20.40028229L^2 + 118.98715321L + 203.72248993`$
 
 $$
 L = \text{Current Level} - 1
