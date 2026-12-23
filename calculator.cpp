@@ -47,8 +47,8 @@ std::string to_lower(const std::string& plain_text) {
 DamageResult damage_calculator(
     std::string weapon_type,
     int weapon_damage,
-    int strength,
-    int weapon_proficiency,
+    double strength,
+    double weapon_proficiency,
     std::string attack_type,
     int m1_count = 0
 ) {
@@ -62,7 +62,7 @@ DamageResult damage_calculator(
     }
 
     const double base_damage =
-        weapon_damage + strength + weapon_proficiency * weapon_multiplier;
+        (weapon_damage + strength + weapon_proficiency) * weapon_multiplier;
 
     DamageResult result{};
     result.base_damage = base_damage;
@@ -101,23 +101,25 @@ double EXP_calculator(
 
     double total_exp = 0.0;
 
-    if (level_type == 'A') {
+    if (level_type == 'A') {// Cooking, Blacksmithing and fishing
         for (int i = current_level; i < objective_level; i++) {
             total_exp += 136.0 * i * i + 1088.0 * i + 3876.0;
         }
-
         return total_exp - current_exp;
     }
 
-    if (level_type == 'B') {
+    if (level_type == 'B') {// Main lvl, strength, vitality, weapon proficiency 
         for (int i = current_level - 1; i < objective_level; i++) {
-            total_exp +=
-                20.40028229 * i * i
-                + 118.98715321 * i
-                + 203.72248993;
+            total_exp += 20.40028229 * i * i + 118.98715321 * i + 203.72248993;
         }
-
         return total_exp - current_exp;
+    }
+
+    if (level_type == 'S') { // Stamina and Agility
+        for (int i = current_level - 1; i < objective_level; i++) {
+            total_exp += 20.40028229 * i * i + 118.98715321 * i + 203.72248993;
+        }
+        return total_exp*0.85 - current_exp;
     }
 
     return 0.0;
